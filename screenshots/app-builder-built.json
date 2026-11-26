@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "جلوبندی‌سازی تهرانسر | غرب تکنیک",
+      "hasCanvas": true,
+      "bodyTextLen": 1801,
+      "bodyTextHash": "e799111c2ed46a67b53bf9d78acf96c587d35384c879c6f0e0103e506e8aac0b",
+      "bodyTextPrefix": "غرب تکنیک خدمات کارگاه مراحل پرسش‌ها تماس نوبت داخل کارواش یاس ·",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "جلوبندی‌سازی تهرانسر | غرب تکنیک",
+      "hasCanvas": true,
+      "bodyTextLen": 1769,
+      "bodyTextHash": "ee4610dc6d8f1d18b86aa07b7af4004711b19122b86a19cd11d0b6af3c9ece4f",
+      "bodyTextPrefix": "غرب تکنیک نوبت داخل کارواش یاس · تهرانسر جلوبندی‌سازی با دقت مدا",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

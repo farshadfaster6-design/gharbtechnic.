@@ -1,0 +1,39 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "جلوبندی‌سازی تهرانسر | غرب تکنیک",
+      "hasCanvas": true,
+      "bodyTextLen": 1897,
+      "bodyTextHash": "db9d3411b4e46adf7e39afe3d2bf4691af34c8a364d95d0a7aff0a5f9833235e",
+      "bodyTextPrefix": "غرب تکنیک خدمات کارگاه مراحل پرسش‌ها تماس نوبت داخل کارواش یاس ·",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/phone-check.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "جلوبندی‌سازی تهرانسر | غرب تکنیک",
+      "hasCanvas": true,
+      "bodyTextLen": 1865,
+      "bodyTextHash": "7ee975ab2fa83bcf08c46c79f6d1da28a6cd7fdd699f0547e20178267ea92b8f",
+      "bodyTextPrefix": "غرب تکنیک نوبت داخل کارواش یاس · تهرانسر جلوبندی‌سازی با دقت مدا",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/phone-check-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND WARNING: this looks like a game/canvas app but src/lib/og/site.json is missing \"type\": \"x:game\". X uses og:type=x:game to present the unfurl as a game card — set it in /workspace/src/lib/og/site.json per /workspace/.grok/skills/og/SKILL.md. Do not invent x:type or overload twitter:card as the game signal.",
+    "BRAND WARNING: this looks like a game/canvas app but /workspace/public/x-banner.jpg is missing. Games need a 50:11 X feed card (1200×264 JPEG) at public/x-banner.jpg — open /workspace/.grok/skills/og/SKILL.md and finish the brand-asset pass."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/phone-check.json"
+}
